@@ -1,14 +1,131 @@
-hallo
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Docoment</title>
+    <title>My personal page</title>
 </head>
 <body>
-    <h1>welcome to my website</h1>
-    <img src="Gojo PC wallpaper.jpg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f3934, #006aff);
+            color: rgb(0, 204, 255);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 650px;
+            width: 100%;
+            background: rgba(255,255,255,0.08);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid #00e1ff;
+            box-shadow: 0 0 30px rgba(0,140,255,0.2);
+        }
+
+        h1 {
+            text-align: center;
+            color: #00d5ff;
+            font-size: 35px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #36d7ff;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #ffffff;
+            padding-bottom: 8px;
+        }
+
+        p {
+            color: #03b3ff;
+            line-height: 1.8;
+        }
+
+        ul {
+            padding-left: 25px;
+            line-height: 2;
+            color: #00d5ff;
+        }
+
+        li {
+            transition: 0.3s;
+        }
+
+        li:hover {
+            color: #00c8ff;
+            transform: translateX(8px);
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 12px 25px;
+            background: linear-gradient(90deg, #00ffd5, #00c8ff);
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 20px #00c8ff;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 35px;
+            color: #ffffff;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Personal Page</h1>
+
+        <h2>About Me</h2>
+
+        <p>Hello! My name is Jauhari.</p>
+        <p>I am learning web development.</p>
+
+        <h2>My Hobbies</h2>
+
+        <ul>
+            <li>Programming</li>
+            <li>Reading</li>
+            <li>Playing Games</li>
+        </ul>
+
+        <h2>My Favorite Website</h2>
+
+        <a href="https://www.wikipedia.org" target="_blank">
+            Visit Wikipedia
+        </a>
+
+        <div class="footer">
+            © 2026 My Personal Page | Created by Jauhari
+        </div>
+
+    </div>
+
 </body>
 </html>
- 
